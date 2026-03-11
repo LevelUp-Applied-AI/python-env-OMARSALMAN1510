@@ -27,3 +27,17 @@ python -m pip install -r requirements-prework.txt
 2. Complete the work
 3. Push the branch and open a PR from your branch to `main`
 4. Submit the PR URL in TalentLMS
+
+## When to use each
+
+### Notebook (.ipynb)
+Use notebooks when:
+- Exploring data interactively
+- Creating reports with explanations and charts
+- Demonstrating analysis step by step
+
+### Script (.py)
+Use scripts when:
+- Running code in production or automation
+- Writing reusable modules
+- Integrating code into pipelines or testing workflows
